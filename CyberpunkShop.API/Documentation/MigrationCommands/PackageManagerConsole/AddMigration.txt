@@ -1,0 +1,1 @@
+﻿Add-Migration -Name InitialCreate -Project CyberpunkShop.Infrastructure -OutputDir "DataAccess/Migrations" -Context DataContext

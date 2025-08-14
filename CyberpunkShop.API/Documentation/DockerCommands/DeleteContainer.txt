@@ -1,0 +1,1 @@
+﻿docker rm cyberpunkshop-potgres

@@ -1,0 +1,11 @@
+﻿1. Run Docker container (all in docker commands folder)
+2. Connect to Database (in dbeaver or some programs for it) (not necessarily)
+3. Update Migration. (
+dotnet ef database update --project CyberpunkShop.Infrastructure --startup-project CyberpunkShop.API --context DataContext
+)
+
+cd ../CyberpunkShop/CyberpunkShop.API
+dotnet clean
+dotnet build
+dotnet run
+go to http://localhost:5256/swagger/index.html

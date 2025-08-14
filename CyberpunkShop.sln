@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CyberpunkShop.API", "CyberpunkShop.API\CyberpunkShop.API.csproj", "{D960146A-DB55-4131-868F-9C662642527A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CyberpunkShop.Application", "CyberpunkShop.Application\CyberpunkShop.Application.csproj", "{387D4E76-BCE3-40B4-9B6A-ABE783BD1CDA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CyberpunkShop.Domain", "CyberpunkShop.Domain\CyberpunkShop.Domain.csproj", "{F509EDBB-6194-46B0-BAE3-89A8DFAD8829}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CyberpunkShop.Infrastructure", "CyberpunkShop.Infrastructure\CyberpunkShop.Infrastructure.csproj", "{FFFF84B6-4EB5-44ED-9D23-BD2D5F30ED1B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D960146A-DB55-4131-868F-9C662642527A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D960146A-DB55-4131-868F-9C662642527A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D960146A-DB55-4131-868F-9C662642527A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D960146A-DB55-4131-868F-9C662642527A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{387D4E76-BCE3-40B4-9B6A-ABE783BD1CDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{387D4E76-BCE3-40B4-9B6A-ABE783BD1CDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{387D4E76-BCE3-40B4-9B6A-ABE783BD1CDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{387D4E76-BCE3-40B4-9B6A-ABE783BD1CDA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F509EDBB-6194-46B0-BAE3-89A8DFAD8829}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F509EDBB-6194-46B0-BAE3-89A8DFAD8829}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F509EDBB-6194-46B0-BAE3-89A8DFAD8829}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F509EDBB-6194-46B0-BAE3-89A8DFAD8829}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFFF84B6-4EB5-44ED-9D23-BD2D5F30ED1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFFF84B6-4EB5-44ED-9D23-BD2D5F30ED1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFFF84B6-4EB5-44ED-9D23-BD2D5F30ED1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFFF84B6-4EB5-44ED-9D23-BD2D5F30ED1B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,1 @@
+﻿dotnet ef migrations add InitialCreate --project CyberpunkShop.Infrastructure --startup-project CyberpunkShop.API --output-dir DataAccess/Migrations --context DataContext

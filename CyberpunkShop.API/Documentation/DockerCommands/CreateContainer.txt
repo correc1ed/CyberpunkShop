@@ -1,0 +1,1 @@
+﻿docker run --name cyberpunkshop-postgres -e POSTGRES_DB=cyberpunkshop -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=1 -p 8585:5432 -d postgres:latest
